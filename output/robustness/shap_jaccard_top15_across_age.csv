@@ -1,0 +1,7 @@
+﻿Age Group 1,Age Group 2,Jaccard (top 15),Shared features,Overlap
+30-39,40-49,0.071,2,"Left angular gyrus, Left superior parietal lobule"
+30-39,50-59,0.034,1,Left middle occipital gyrus
+30-39,60-69,0.034,1,Right middle cingulate gyrus
+40-49,50-59,0.071,2,"Left occipital pole, Right inferior temporal gyrus"
+40-49,60-69,0.034,1,Left occipital pole
+50-59,60-69,0.154,4,"Left occipital pole, Left posterior orbital gyrus, Right frontal operculum, Right middle frontal gyrus"

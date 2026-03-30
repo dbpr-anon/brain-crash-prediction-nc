@@ -1,0 +1,3 @@
+﻿Metric,N_cells,N_male_higher,N_female_higher,N_tied,N_sig_FDR_0.05,Mean_Cohen_d
+ROC-AUC,33,13,20,0,12,0.295
+PR-AUC,33,11,22,0,10,0.29

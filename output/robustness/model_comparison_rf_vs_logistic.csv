@@ -1,0 +1,17 @@
+﻿Age Group,Model,ROC-AUC,PR-AUC
+30-39,Logistic (demographics only),0.526 +/- 0.056,0.215 +/- 0.038
+30-39,Logistic (demographics + TotalGM),0.556 +/- 0.056,0.230 +/- 0.045
+30-39,Logistic (demographics + 100 regions),0.704 +/- 0.053,0.369 +/- 0.076
+30-39,Random Forest (full pipeline),0.872 +/- 0.035,0.731 +/- 0.068
+40-49,Logistic (demographics only),0.550 +/- 0.037,0.137 +/- 0.020
+40-49,Logistic (demographics + TotalGM),0.547 +/- 0.037,0.137 +/- 0.020
+40-49,Logistic (demographics + 100 regions),0.626 +/- 0.034,0.172 +/- 0.024
+40-49,Random Forest (full pipeline),0.872 +/- 0.021,0.678 +/- 0.050
+50-59,Logistic (demographics only),0.533 +/- 0.032,0.112 +/- 0.012
+50-59,Logistic (demographics + TotalGM),0.541 +/- 0.031,0.113 +/- 0.013
+50-59,Logistic (demographics + 100 regions),0.637 +/- 0.036,0.157 +/- 0.027
+50-59,Random Forest (full pipeline),0.883 +/- 0.017,0.671 +/- 0.045
+60-69,Logistic (demographics only),0.524 +/- 0.048,0.091 +/- 0.020
+60-69,Logistic (demographics + TotalGM),0.527 +/- 0.046,0.086 +/- 0.015
+60-69,Logistic (demographics + 100 regions),0.642 +/- 0.044,0.126 +/- 0.025
+60-69,Random Forest (full pipeline),0.864 +/- 0.034,0.626 +/- 0.080

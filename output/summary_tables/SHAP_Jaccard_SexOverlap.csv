@@ -1,0 +1,4 @@
+﻿Level,Top_N,Jaccard,N_shared,N_male_only,N_female_only,Shared_features
+Overall,10,0.0526,1,9,9,Right opercular part of the inferior frontal gyrus
+Overall,15,0.0714,2,13,13,Left parahippocampal gyrus; Right opercular part of the inferior frontal gyrus
+Overall,20,0.0811,3,17,17,Left frontal operculum; Left parahippocampal gyrus; Right opercular part of the inferior frontal gyrus

@@ -1,0 +1,24 @@
+# Python dependencies for brain-crash-prediction (NC version)
+# Tested with Python 3.9.13
+
+# Core ML
+scikit-learn==1.2.2
+imbalanced-learn==0.10.1
+
+# Explainability
+shap==0.42.1
+
+# Data manipulation
+pandas==1.5.3
+numpy==1.24.3
+openpyxl==3.0.10
+
+# Statistical testing
+scipy==1.10.1
+statsmodels==0.13.5
+
+# Visualisation
+matplotlib==3.7.1
+
+# Note: statsmodels is required for LOWESS-based calibration (ICI, E50, E90).
+# The baseline and sensitivity pipelines do not require shap or statsmodels.

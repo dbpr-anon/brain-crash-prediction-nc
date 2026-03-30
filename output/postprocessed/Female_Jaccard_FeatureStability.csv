@@ -1,0 +1,6 @@
+﻿Sex,AgeGroup,Age Group,Accident,Crash Type,n_bootstraps,Mean_n_features,Jaccard_mean,Jaccard_sd,Jaccard_median,Jaccard_min,n_pairs
+Female,30-40,30-39,AccidentAll,All.Tct,100,23.4,0.1617,0.0704,0.1591,0.0,4950
+Female,30-70,30-69,AccidentAll,All.Tct,100,52.2,0.3487,0.1606,0.3623,0.0,4950
+Female,40-50,40-49,AccidentAll,All.Tct,100,62.1,0.4513,0.1041,0.4568,0.1273,4950
+Female,50-60,50-59,AccidentAll,All.Tct,100,60.1,0.4293,0.1125,0.4167,0.1132,4950
+Female,60-70,60-69,AccidentAll,All.Tct,100,50.2,0.3493,0.096,0.3506,0.0411,4950

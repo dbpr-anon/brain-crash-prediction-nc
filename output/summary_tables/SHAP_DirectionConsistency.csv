@@ -1,0 +1,101 @@
+﻿Feature,Male_MeanAbs,Male_MeanDir,Male_Dir,Female_MeanAbs,Female_MeanDir,Female_Dir,Direction_consistent,Both_available
+Right precuneus,0.03006,-0.02104,protective,0.01383,-0.01003,protective,True,True
+Right frontal pole,0.02484,-0.01732,protective,0.01854,-0.01339,protective,True,True
+Right opercular part of the inferior frontal gyrus,0.02417,-0.01871,protective,0.02887,-0.02081,protective,True,True
+Right anterior cingulate gyrus,0.02391,-0.01737,protective,0.01725,-0.01293,protective,True,True
+Right inferior occipital gyrus,0.02316,-0.01728,protective,0.01476,-0.01108,protective,True,True
+Left frontal operculum,0.02243,-0.01599,protective,0.01996,-0.01474,protective,True,True
+Left precuneus,0.02226,-0.01619,protective,0.01807,-0.01241,protective,True,True
+Right central operculum,0.0222,-0.01628,protective,0.01723,-0.01306,protective,True,True
+Right superior temporal gyrus,0.02182,-0.01612,protective,0.01851,-0.01314,protective,True,True
+Left occipital fusiform gyrus,0.02182,-0.01653,protective,0.01962,-0.01461,protective,True,True
+Left parahippocampal gyrus,0.02143,-0.01502,protective,0.02101,-0.01495,protective,True,True
+Right superior occipital gyrus,0.02117,-0.01536,protective,0.01777,-0.01295,protective,True,True
+Left precentral gyrus,0.0209,-0.01518,protective,0.01587,-0.01169,protective,True,True
+Left anterior cingulate gyrus,0.02063,-0.01549,protective,0.01506,-0.01105,protective,True,True
+Right postcentral gyrus,0.02059,-0.01539,protective,0.01866,-0.01453,protective,True,True
+Left frontal pole,0.02042,-0.01448,protective,0.0168,-0.01174,protective,True,True
+Left supramarginal gyrus,0.0202,-0.01548,protective,0.01613,-0.01202,protective,True,True
+Right posterior orbital gyrus,0.02019,-0.01454,protective,0.01657,-0.01146,protective,True,True
+Left postcentral gyrus,0.01996,-0.01471,protective,0.01848,-0.01349,protective,True,True
+Right precentral gyrus,0.01994,-0.01438,protective,0.01493,-0.0114,protective,True,True
+Right precentral gyrus medial segment,0.01976,-0.01424,protective,0.01782,-0.01293,protective,True,True
+Right supramarginal gyrus,0.01976,-0.01389,protective,0.01785,-0.01369,protective,True,True
+Right inferior temporal gyrus,0.01962,-0.01408,protective,0.0173,-0.01331,protective,True,True
+Left medial frontal cortex,0.01935,-0.01426,protective,0.0167,-0.01217,protective,True,True
+Right occipital fusiform gyrus,0.01926,-0.01398,protective,0.01404,-0.01007,protective,True,True
+Right triangular part of the inferior frontal gyrus,0.01912,-0.01415,protective,0.01534,-0.01142,protective,True,True
+Right postcentral gyrus medial segment,0.01899,-0.01406,protective,0.02116,-0.01507,protective,True,True
+Right middle temporal gyrus,0.01874,-0.01409,protective,0.01607,-0.01227,protective,True,True
+Right transverse temporal gyrus,0.01848,-0.01301,protective,0.02054,-0.0149,protective,True,True
+Right frontal operculum,0.01831,-0.01299,protective,0.01501,-0.01071,protective,True,True
+Left postcentral gyrus medial segment,0.01821,-0.01332,protective,0.01583,-0.01127,protective,True,True
+Left middle cingulate gyrus,0.01816,-0.01274,protective,0.01648,-0.0125,protective,True,True
+Left posterior insula,0.01812,-0.01317,protective,0.01397,-0.00988,protective,True,True
+Right posterior insula,0.01787,-0.01315,protective,0.01476,-0.01045,protective,True,True
+Left central operculum,0.01785,-0.01306,protective,0.01672,-0.01257,protective,True,True
+Left Basal Forebrain,0.01761,-0.01281,protective,0.02427,-0.01823,protective,True,True
+Left inferior temporal gyrus,0.0176,-0.01255,protective,0.0205,-0.01522,protective,True,True
+Left occipital pole,0.0175,-0.01222,protective,0.01806,-0.01316,protective,True,True
+Left gyrus rectus,0.0173,-0.01225,protective,0.01723,-0.01189,protective,True,True
+Left posterior cingulate gyrus,0.01725,-0.01236,protective,0.01767,-0.01255,protective,True,True
+Right planum polare,0.01712,-0.01205,protective,0.01682,-0.01098,protective,True,True
+Right entorhinal area,0.01708,-0.01241,protective,0.01649,-0.01215,protective,True,True
+Left superior parietal lobule,0.01696,-0.01221,protective,0.0264,-0.01878,protective,True,True
+Left subcallosal area,0.01695,-0.01194,protective,0.01688,-0.01255,protective,True,True
+Left superior temporal gyrus,0.01688,-0.01252,protective,0.01902,-0.01344,protective,True,True
+Left fusiform gyrus,0.01678,-0.01216,protective,0.01886,-0.01375,protective,True,True
+Right parahippocampal gyrus,0.01677,-0.01185,protective,0.01685,-0.01265,protective,True,True
+Left superior occipital gyrus,0.01669,-0.01231,protective,0.01393,-0.00992,protective,True,True
+Left superior frontal gyrus medial segment,0.01661,-0.0121,protective,0.01536,-0.01135,protective,True,True
+Right angular gyrus,0.01661,-0.01212,protective,0.01859,-0.01349,protective,True,True
+Left middle frontal gyrus,0.01657,-0.0125,protective,0.01996,-0.01385,protective,True,True
+Right subcallosal area,0.01653,-0.01221,protective,0.01392,-0.01017,protective,True,True
+Left planum temporale,0.0165,-0.01234,protective,0.01593,-0.01156,protective,True,True
+Left opercular part of the inferior frontal gyrus,0.01645,-0.01197,protective,0.01955,-0.01439,protective,True,True
+Left medial orbital gyrus,0.01641,-0.01209,protective,0.01682,-0.01228,protective,True,True
+Right parietal operculum,0.01637,-0.01187,protective,0.02349,-0.01741,protective,True,True
+Left entorhinal area,0.01635,-0.01147,protective,0.02093,-0.01554,protective,True,True
+Left inferior occipital gyrus,0.01629,-0.01181,protective,0.01723,-0.01296,protective,True,True
+Right medial frontal cortex,0.01624,-0.012,protective,0.02069,-0.01484,protective,True,True
+Left anterior orbital gyrus,0.01623,-0.0116,protective,0.01986,-0.01288,protective,True,True
+Left triangular part of the inferior frontal gyrus,0.01621,-0.01192,protective,0.0151,-0.01096,protective,True,True
+Right posterior cingulate gyrus,0.01615,-0.01187,protective,0.01924,-0.01375,protective,True,True
+Left planum polare,0.01614,-0.01199,protective,0.0163,-0.01155,protective,True,True
+Left parietal operculum,0.01602,-0.01173,protective,0.01539,-0.0112,protective,True,True
+Left middle temporal gyrus,0.01596,-0.01202,protective,0.01724,-0.0132,protective,True,True
+Left posterior orbital gyrus,0.01593,-0.01189,protective,0.01781,-0.01284,protective,True,True
+Right calcarine cortex,0.01585,-0.01181,protective,0.01705,-0.01264,protective,True,True
+Left middle occipital gyrus,0.01581,-0.01102,protective,0.01376,-0.01033,protective,True,True
+Right occipital pole,0.01569,-0.01123,protective,0.01947,-0.01365,protective,True,True
+Left lingual gyrus,0.01568,-0.01117,protective,0.01858,-0.0138,protective,True,True
+Left angular gyrus,0.01555,-0.01167,protective,0.01714,-0.01252,protective,True,True
+Left temporal pole,0.01553,-0.01078,protective,0.01926,-0.01405,protective,True,True
+Right middle cingulate gyrus,0.01544,-0.01158,protective,0.02464,-0.01706,protective,True,True
+Right superior frontal gyrus,0.01542,-0.01136,protective,0.01742,-0.01277,protective,True,True
+Right superior parietal lobule,0.01528,-0.01126,protective,0.02166,-0.01568,protective,True,True
+Left precentral gyrus medial segment,0.01523,-0.01061,protective,0.01756,-0.01243,protective,True,True
+Right gyrus rectus,0.0152,-0.01114,protective,0.0212,-0.0153,protective,True,True
+Left transverse temporal gyrus,0.01515,-0.01086,protective,0.0179,-0.01293,protective,True,True
+Right supplementary motor cortex,0.01507,-0.01105,protective,0.01326,-0.0099,protective,True,True
+Right planum temporale,0.01499,-0.01082,protective,0.03026,-0.02274,protective,True,True
+Right lateral orbital gyrus,0.01489,-0.0112,protective,0.02141,-0.01437,protective,True,True
+Right middle occipital gyrus,0.01468,-0.01082,protective,0.01555,-0.01139,protective,True,True
+Right cuneus,0.01448,-0.01053,protective,0.01703,-0.01278,protective,True,True
+Right lingual gyrus,0.01439,-0.01069,protective,0.02131,-0.01599,protective,True,True
+Right anterior orbital gyrus,0.01412,-0.01042,protective,0.01859,-0.01315,protective,True,True
+Right superior frontal gyrus medial segment,0.01412,-0.01042,protective,0.01463,-0.01082,protective,True,True
+Left cuneus,0.01407,-0.01041,protective,0.01478,-0.0108,protective,True,True
+Right fusiform gyrus,0.01405,-0.0103,protective,0.01377,-0.00986,protective,True,True
+Left superior frontal gyrus,0.01386,-0.00999,protective,0.01857,-0.01399,protective,True,True
+Right orbital part of the inferior frontal gyrus,0.01382,-0.01041,protective,0.01716,-0.0128,protective,True,True
+Right anterior insula,0.01373,-0.01005,protective,0.01558,-0.01139,protective,True,True
+Left calcarine cortex,0.0137,-0.01025,protective,0.01233,-0.00863,protective,True,True
+Right temporal pole,0.01355,-0.00992,protective,0.01701,-0.0124,protective,True,True
+Right medial orbital gyrus,0.01347,-0.00989,protective,0.01355,-0.01008,protective,True,True
+Right Basal Forebrain,0.01332,-0.01007,protective,0.01861,-0.01348,protective,True,True
+Right middle frontal gyrus,0.01319,-0.01006,protective,0.0213,-0.01514,protective,True,True
+Left orbital part of the inferior frontal gyrus,0.01268,-0.00934,protective,0.02287,-0.01623,protective,True,True
+Left anterior insula,0.01217,-0.00901,protective,0.01422,-0.0106,protective,True,True
+Left lateral orbital gyrus,0.01165,-0.0086,protective,0.01837,-0.01269,protective,True,True
+Left supplementary motor cortex,0.01162,-0.00865,protective,0.01801,-0.01333,protective,True,True

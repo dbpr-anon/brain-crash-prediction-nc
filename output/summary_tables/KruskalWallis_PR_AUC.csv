@@ -1,0 +1,5 @@
+﻿Sex,Metric,KW_H,KW_df,KW_p,KW_sig_0.05
+Male,ROC-AUC,5.911,3,0.116,no
+Male,PR-AUC,101.886,3,0.0,yes
+Female,ROC-AUC,4.397,3,0.2217,no
+Female,PR-AUC,41.532,3,0.0,yes

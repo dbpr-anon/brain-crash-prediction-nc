@@ -1,0 +1,16 @@
+Temporal Subgroup Analysis Report
+========================================
+
+Status: NOT FEASIBLE with current data
+
+Reason: The dataset (neuro_crash_features.xlsx) contains only
+binary crash indicators (0/1) for each crash type.
+No temporal information about when crashes occurred is available.
+
+Recommendation: This should be noted as a limitation.
+The 10-year recall window is already discussed in the manuscript.
+If crash timing data becomes available, this script can be
+re-run to compare recent vs. distant crashes.
+
+Proxy analysis: Crash-type-specific results saved to
+crash_type_specific_results.csv

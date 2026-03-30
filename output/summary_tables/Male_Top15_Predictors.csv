@@ -1,0 +1,16 @@
+Feature,Selection Frequency (%),SHAP Mean |value|,SHAP Mean direction,Direction
+Right precuneus,35.1,0.03006,-0.02104,larger→lower risk
+Right frontal pole,34.6,0.02484,-0.01732,larger→lower risk
+Right precentral gyrus medial segment,34.1,0.01976,-0.01424,larger→lower risk
+Left superior parietal lobule,33.5,0.01696,-0.01221,larger→lower risk
+Left gyrus rectus,33.5,0.0173,-0.01225,larger→lower risk
+Left posterior insula,32.8,0.01812,-0.01317,larger→lower risk
+Left inferior temporal gyrus,32.7,0.0176,-0.01255,larger→lower risk
+Right middle temporal gyrus,32.5,0.01874,-0.01409,larger→lower risk
+Right superior temporal gyrus,32.4,0.02182,-0.01612,larger→lower risk
+Left middle temporal gyrus,32.1,0.01596,-0.01202,larger→lower risk
+Left cuneus,32.0,0.01407,-0.01041,larger→lower risk
+Right postcentral gyrus medial segment,32.0,0.01899,-0.01406,larger→lower risk
+Left precentral gyrus medial segment,31.9,0.01523,-0.01061,larger→lower risk
+Left supramarginal gyrus,31.8,0.0202,-0.01548,larger→lower risk
+Left occipital pole,31.4,0.0175,-0.01222,larger→lower risk

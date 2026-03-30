@@ -1,0 +1,52 @@
+# Data files (not shared publicly; available on request)
+data/*.xlsx
+data/*.csv
+*.xlsx
+
+# Trained models (too large for git; regeneratable)
+*.pkl
+*.joblib
+models/
+
+# Full per-bootstrap output (regeneratable from pipeline)
+# Only summary_tables/ and postprocessed/ are tracked
+output/full_bootstrap/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+logs/
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Personal notes (not for public repo)
+SCRIPT_MAPPING.md
+CODE_AVAILABILITY_NHB_PLAN.md
+CODE_AVAILABILITY_NC_PLAN.md

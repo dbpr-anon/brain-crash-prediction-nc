@@ -1,0 +1,42 @@
+GLOBAL GREY-MATTER SENSITIVITY ANALYSIS
+Run: 2026-03-01 20:11
+======================================================================
+
+PURPOSE
+-------
+Tests whether the uniformly protective SHAP direction (all 100 GM
+regions show larger volume = lower crash risk) reflects a global
+grey-matter integrity signal vs. regionally specific contributions.
+
+NOTE ON ICV NORMALISATION
+-------------------------
+All GM volumes are already ICV-normalised (regional volume / ICV)
+before input to the pipeline. TotalGM is the sum of these 100
+normalised values = total proportion of ICV occupied by grey matter.
+
+ANALYSIS 1: INCREMENTAL ROC-AUC (All.Tct only)
+--------------------------------------------------
+  30-39:  Demographics=0.526  +TotalGM=0.556 (Δ=+0.030)  +100Regions=0.704 (Δ=+0.147)
+  40-49:  Demographics=0.550  +TotalGM=0.547 (Δ=-0.003)  +100Regions=0.626 (Δ=+0.079)
+  50-59:  Demographics=0.533  +TotalGM=0.541 (Δ=+0.008)  +100Regions=0.637 (Δ=+0.096)
+  60-69:  Demographics=0.524  +TotalGM=0.527 (Δ=+0.004)  +100Regions=0.642 (Δ=+0.115)
+  30-69:  Demographics=0.587  +TotalGM=0.588 (Δ=+0.001)  +100Regions=0.604 (Δ=+0.016)
+
+ANALYSIS 2-3: DIRECTION CONSISTENCY SUMMARY
+--------------------------------------------------
+  Regions uniformly negative (raw, across all age groups):     10/100 (10.0%)
+  Regions uniformly negative (partial, TotalGM controlled):    9/100 (9.0%)
+  Regions that change direction after TotalGM control:         1 (1.0%)
+
+INTERPRETATION GUIDE
+--------------------
+If ΔA→B is large (>0.05) and ΔB→C is small (<0.02):
+  → Global GM drives prediction; regional specificity is minimal.
+If ΔA→B is modest (<0.05) and ΔB→C is meaningful (>0.05):
+  → Regional GM contributes beyond global GM; specificity is real.
+If ≥80% of regions remain negative after TotalGM control:
+  → The protective direction is not purely a global artefact;
+    it reflects widespread regional brain-reserve associations.
+If <50% remain negative after control:
+  → The SHAP direction may largely reflect total brain size;
+    this should be disclosed more prominently as a limitation.

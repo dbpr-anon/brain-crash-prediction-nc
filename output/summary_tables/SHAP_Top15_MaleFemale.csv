@@ -1,0 +1,16 @@
+﻿Rank,Male_Feature,Male_SHAP_MeanAbs,Male_SHAP_MeanDir,Male_Direction,Female_Feature,Female_SHAP_MeanAbs,Female_SHAP_MeanDir,Female_Direction
+1,Right precuneus,0.03006,-0.02104,larger→lower risk,Right planum temporale,0.03026,-0.02274,larger→lower risk
+2,Right frontal pole,0.02484,-0.01732,larger→lower risk,Right opercular part of the inferior frontal gyrus,0.02887,-0.02081,larger→lower risk
+3,Right opercular part of the inferior frontal gyrus,0.02417,-0.01871,larger→lower risk,Left superior parietal lobule,0.0264,-0.01878,larger→lower risk
+4,Right anterior cingulate gyrus,0.02391,-0.01737,larger→lower risk,Right middle cingulate gyrus,0.02464,-0.01706,larger→lower risk
+5,Right inferior occipital gyrus,0.02316,-0.01728,larger→lower risk,Left Basal Forebrain,0.02427,-0.01823,larger→lower risk
+6,Left frontal operculum,0.02243,-0.01599,larger→lower risk,Right parietal operculum,0.02349,-0.01741,larger→lower risk
+7,Left precuneus,0.02226,-0.01619,larger→lower risk,Left orbital part of the inferior frontal gyrus,0.02287,-0.01623,larger→lower risk
+8,Right central operculum,0.0222,-0.01628,larger→lower risk,Right superior parietal lobule,0.02166,-0.01568,larger→lower risk
+9,Right superior temporal gyrus,0.02182,-0.01612,larger→lower risk,Right lateral orbital gyrus,0.02141,-0.01437,larger→lower risk
+10,Left occipital fusiform gyrus,0.02182,-0.01653,larger→lower risk,Right lingual gyrus,0.02131,-0.01599,larger→lower risk
+11,Left parahippocampal gyrus,0.02143,-0.01502,larger→lower risk,Right middle frontal gyrus,0.0213,-0.01514,larger→lower risk
+12,Right superior occipital gyrus,0.02117,-0.01536,larger→lower risk,Right gyrus rectus,0.0212,-0.0153,larger→lower risk
+13,Left precentral gyrus,0.0209,-0.01518,larger→lower risk,Right postcentral gyrus medial segment,0.02116,-0.01507,larger→lower risk
+14,Left anterior cingulate gyrus,0.02063,-0.01549,larger→lower risk,Left parahippocampal gyrus,0.02101,-0.01495,larger→lower risk
+15,Right postcentral gyrus,0.02059,-0.01539,larger→lower risk,Left entorhinal area,0.02093,-0.01554,larger→lower risk

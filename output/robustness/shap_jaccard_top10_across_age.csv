@@ -1,0 +1,7 @@
+﻿Age Group 1,Age Group 2,Jaccard (top 10),Shared features,Overlap
+30-39,40-49,0.053,1,Left angular gyrus
+30-39,50-59,0.000,0,None
+30-39,60-69,0.000,0,None
+40-49,50-59,0.000,0,None
+40-49,60-69,0.000,0,None
+50-59,60-69,0.111,2,"Left occipital pole, Right frontal operculum"

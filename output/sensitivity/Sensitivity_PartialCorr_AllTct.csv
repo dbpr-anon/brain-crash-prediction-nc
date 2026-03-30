@@ -1,0 +1,501 @@
+﻿AgeGroup,AgeLabel,Region,Spearman_r_raw,p_raw,Spearman_r_partial,p_partial,Direction_raw,Direction_partial,Direction_preserved
+30-40,30-39,Right Basal Forebrain,0.0167,0.6896,0.0159,0.7031,positive,positive,False
+30-40,30-39,Right anterior orbital gyrus,0.01,0.8109,0.017,0.6845,positive,positive,False
+30-40,30-39,Right central operculum,0.0221,0.5964,0.0374,0.3707,positive,positive,False
+30-40,30-39,Right frontal operculum,0.0424,0.3096,0.0388,0.3523,positive,positive,False
+30-40,30-39,Right frontal pole,-0.0621,0.1364,-0.0362,0.3859,negative,negative,True
+30-40,30-39,Right gyrus rectus,-0.0053,0.8987,0.016,0.702,negative,positive,False
+30-40,30-39,Right lateral orbital gyrus,-0.0154,0.7123,0.0146,0.7259,negative,positive,False
+30-40,30-39,Right medial frontal cortex,0.0014,0.9738,0.026,0.5341,positive,positive,False
+30-40,30-39,Right middle frontal gyrus,-0.0479,0.2514,-0.0001,0.9973,negative,negative,True
+30-40,30-39,Right medial orbital gyrus,-0.0035,0.933,0.0327,0.4341,negative,positive,False
+30-40,30-39,Right precentral gyrus medial segment,-0.0332,0.427,-0.0211,0.6125,negative,negative,True
+30-40,30-39,Right superior frontal gyrus medial segment,0.0193,0.6445,0.0414,0.3216,positive,positive,False
+30-40,30-39,Right opercular part of the inferior frontal gyrus,0.0154,0.7114,0.0424,0.3094,positive,positive,False
+30-40,30-39,Right orbital part of the inferior frontal gyrus,0.0169,0.6864,0.0332,0.426,positive,positive,False
+30-40,30-39,Right posterior orbital gyrus,0.0156,0.709,0.0465,0.2652,positive,positive,False
+30-40,30-39,Right precentral gyrus,0.0172,0.6808,0.0343,0.4108,positive,positive,False
+30-40,30-39,Right subcallosal area,-0.0047,0.9111,0.0227,0.587,negative,positive,False
+30-40,30-39,Right superior frontal gyrus,-0.0119,0.7757,-0.0113,0.7872,negative,negative,True
+30-40,30-39,Right supplementary motor cortex,0.0365,0.3819,0.0502,0.2291,positive,positive,False
+30-40,30-39,Right triangular part of the inferior frontal gyrus,0.0065,0.877,0.0048,0.9085,positive,positive,False
+30-40,30-39,Left Basal Forebrain,-0.0138,0.7419,0.027,0.5185,negative,positive,False
+30-40,30-39,Left anterior orbital gyrus,0.0378,0.3651,0.0439,0.2926,positive,positive,False
+30-40,30-39,Left central operculum,-0.0059,0.8878,0.0416,0.3184,negative,positive,False
+30-40,30-39,Left frontal operculum,0.0331,0.4285,0.0578,0.1657,positive,positive,False
+30-40,30-39,Left frontal pole,-0.0072,0.8622,-0.001,0.9806,negative,negative,True
+30-40,30-39,Left gyrus rectus,-0.0069,0.8686,0.0308,0.4613,negative,positive,False
+30-40,30-39,Left lateral orbital gyrus,0.0471,0.2593,0.0417,0.3182,positive,positive,False
+30-40,30-39,Left medial frontal cortex,-0.0076,0.8563,0.0298,0.4755,negative,positive,False
+30-40,30-39,Left middle frontal gyrus,0.0155,0.7109,0.0418,0.3167,positive,positive,False
+30-40,30-39,Left medial orbital gyrus,0.0106,0.7993,0.0398,0.34,positive,positive,False
+30-40,30-39,Left precentral gyrus medial segment,0.0158,0.7049,0.044,0.2919,positive,positive,False
+30-40,30-39,Left superior frontal gyrus medial segment,-0.0152,0.7156,-0.0019,0.9638,negative,negative,True
+30-40,30-39,Left opercular part of the inferior frontal gyrus,0.0015,0.9708,0.0127,0.7602,positive,positive,False
+30-40,30-39,Left orbital part of the inferior frontal gyrus,0.043,0.3025,0.0428,0.305,positive,positive,False
+30-40,30-39,Left posterior orbital gyrus,0.0436,0.2964,0.034,0.4156,positive,positive,False
+30-40,30-39,Left precentral gyrus,-0.0534,0.2004,-0.0212,0.6117,negative,negative,True
+30-40,30-39,Left subcallosal area,0.0256,0.5396,0.0413,0.3222,positive,positive,False
+30-40,30-39,Left superior frontal gyrus,-0.0212,0.6117,0.0003,0.9943,negative,positive,False
+30-40,30-39,Left supplementary motor cortex,-0.0098,0.8148,0.0032,0.9393,negative,positive,False
+30-40,30-39,Left triangular part of the inferior frontal gyrus,0.0113,0.7872,0.0159,0.7027,positive,positive,False
+30-40,30-39,Right entorhinal area,-0.0117,0.78,0.0128,0.7594,negative,positive,False
+30-40,30-39,Right fusiform gyrus,-0.0735,0.078,-0.0344,0.4101,negative,negative,True
+30-40,30-39,Right inferior temporal gyrus,-0.0071,0.8656,0.0192,0.6464,negative,positive,False
+30-40,30-39,Right middle temporal gyrus,0.0297,0.4763,0.0544,0.192,positive,positive,False
+30-40,30-39,Right parahippocampal gyrus,-0.0253,0.5446,-0.0054,0.8964,negative,negative,True
+30-40,30-39,Right planum polare,0.0744,0.0745,0.1075,0.0098,positive,positive,False
+30-40,30-39,Right planum temporale,0.052,0.2128,0.0731,0.0798,positive,positive,False
+30-40,30-39,Right superior temporal gyrus,-0.0409,0.3266,-0.0265,0.5258,negative,negative,True
+30-40,30-39,Right temporal pole,-0.0124,0.7671,0.0059,0.8877,negative,positive,False
+30-40,30-39,Right transverse temporal gyrus,0.0502,0.2291,0.0683,0.1014,positive,positive,False
+30-40,30-39,Left entorhinal area,-0.0068,0.8711,0.0121,0.7714,negative,positive,False
+30-40,30-39,Left fusiform gyrus,-0.0844,0.0428,-0.0428,0.3057,negative,negative,True
+30-40,30-39,Left inferior temporal gyrus,-0.0577,0.1666,-0.0504,0.2274,negative,negative,True
+30-40,30-39,Left middle temporal gyrus,-0.0264,0.5264,0.0037,0.9288,negative,positive,False
+30-40,30-39,Left parahippocampal gyrus,-0.0462,0.2686,-0.0148,0.7238,negative,negative,True
+30-40,30-39,Left planum polare,-0.0016,0.9688,0.0575,0.168,negative,positive,False
+30-40,30-39,Left planum temporale,0.0344,0.4097,0.0383,0.3594,positive,positive,False
+30-40,30-39,Left superior temporal gyrus,0.0585,0.1607,0.0435,0.2972,positive,positive,False
+30-40,30-39,Left temporal pole,-0.0299,0.474,-0.0089,0.831,negative,negative,True
+30-40,30-39,Left transverse temporal gyrus,0.0333,0.4245,0.0543,0.1935,positive,positive,False
+30-40,30-39,Right angular gyrus,-0.0763,0.0674,-0.0208,0.6183,negative,negative,True
+30-40,30-39,Right postcentral gyrus medial segment,-0.0799,0.0553,-0.0597,0.1526,negative,negative,True
+30-40,30-39,Right precuneus,-0.1152,0.0056,-0.0544,0.1924,negative,negative,True
+30-40,30-39,Right parietal operculum,0.0136,0.7438,0.0384,0.3577,positive,positive,False
+30-40,30-39,Right postcentral gyrus,-0.0734,0.0782,-0.0109,0.7946,negative,negative,True
+30-40,30-39,Right supramarginal gyrus,-0.0863,0.0384,-0.0457,0.2733,negative,negative,True
+30-40,30-39,Right superior parietal lobule,-0.06,0.1503,-0.0384,0.3582,negative,negative,True
+30-40,30-39,Left angular gyrus,-0.0847,0.0422,-0.0147,0.7255,negative,negative,True
+30-40,30-39,Left postcentral gyrus medial segment,-0.068,0.103,-0.0474,0.2556,negative,negative,True
+30-40,30-39,Left precuneus,-0.0986,0.018,-0.0313,0.4538,negative,negative,True
+30-40,30-39,Left parietal operculum,0.0151,0.7174,0.0433,0.2999,positive,positive,False
+30-40,30-39,Left postcentral gyrus,-0.0687,0.0996,-0.0299,0.4745,negative,negative,True
+30-40,30-39,Left supramarginal gyrus,-0.0497,0.2335,-0.0032,0.938,negative,negative,True
+30-40,30-39,Left superior parietal lobule,-0.0951,0.0225,-0.0499,0.2317,negative,negative,True
+30-40,30-39,Right calcarine cortex,-0.0323,0.4395,0.0124,0.7671,negative,positive,False
+30-40,30-39,Right cuneus,-0.1036,0.0129,-0.0546,0.1905,negative,negative,True
+30-40,30-39,Right inferior occipital gyrus,-0.0092,0.8255,0.0256,0.5395,negative,positive,False
+30-40,30-39,Right lingual gyrus,-0.116,0.0053,-0.0841,0.0436,negative,negative,True
+30-40,30-39,Right middle occipital gyrus,-0.0468,0.2622,-0.0135,0.7468,negative,negative,True
+30-40,30-39,Right occipital pole,0.0287,0.4915,0.0342,0.4124,positive,positive,False
+30-40,30-39,Right occipital fusiform gyrus,-0.0173,0.6781,-0.0188,0.6522,negative,negative,True
+30-40,30-39,Right superior occipital gyrus,-0.0393,0.3458,-0.0246,0.5563,negative,negative,True
+30-40,30-39,Left calcarine cortex,-0.0543,0.193,-0.0109,0.7932,negative,negative,True
+30-40,30-39,Left cuneus,-0.0567,0.174,-0.0185,0.6578,negative,negative,True
+30-40,30-39,Left inferior occipital gyrus,-0.0692,0.0973,-0.0295,0.4791,negative,negative,True
+30-40,30-39,Left lingual gyrus,-0.0827,0.0472,-0.0548,0.1891,negative,negative,True
+30-40,30-39,Left middle occipital gyrus,-0.0929,0.0257,-0.0706,0.0906,negative,negative,True
+30-40,30-39,Left occipital pole,0.0124,0.7671,0.0217,0.603,positive,positive,False
+30-40,30-39,Left occipital fusiform gyrus,-0.0849,0.0417,-0.0662,0.1125,negative,negative,True
+30-40,30-39,Left superior occipital gyrus,-0.0296,0.4782,0.0204,0.6246,negative,positive,False
+30-40,30-39,Right anterior cingulate gyrus,-0.0663,0.1118,-0.0454,0.2763,negative,negative,True
+30-40,30-39,Right middle cingulate gyrus,-0.084,0.0439,-0.0642,0.1241,negative,negative,True
+30-40,30-39,Right posterior cingulate gyrus,-0.0259,0.5355,0.0329,0.4306,negative,positive,False
+30-40,30-39,Left anterior cingulate gyrus,-0.0016,0.9688,0.0399,0.3391,negative,positive,False
+30-40,30-39,Left middle cingulate gyrus,-0.042,0.3147,-0.0059,0.8884,negative,negative,True
+30-40,30-39,Left posterior cingulate gyrus,-0.0534,0.2006,-0.022,0.598,negative,negative,True
+30-40,30-39,Right anterior insula,0.0027,0.9489,0.0328,0.4324,positive,positive,False
+30-40,30-39,Right posterior insula,-0.0518,0.2149,0.0068,0.8704,negative,positive,False
+30-40,30-39,Left anterior insula,-0.0282,0.4986,0.0118,0.7778,negative,positive,False
+30-40,30-39,Left posterior insula,0.0096,0.8187,0.0548,0.1892,positive,positive,False
+40-50,40-49,Right Basal Forebrain,-0.0166,0.4297,-0.0129,0.5391,negative,negative,True
+40-50,40-49,Right anterior orbital gyrus,0.0326,0.1212,0.0209,0.3198,positive,positive,False
+40-50,40-49,Right central operculum,0.0071,0.7367,-0.0088,0.6757,positive,negative,False
+40-50,40-49,Right frontal operculum,0.0163,0.4381,0.0037,0.8599,positive,positive,False
+40-50,40-49,Right frontal pole,0.0123,0.5583,0.0097,0.6441,positive,positive,False
+40-50,40-49,Right gyrus rectus,-0.0328,0.118,-0.027,0.1989,negative,negative,True
+40-50,40-49,Right lateral orbital gyrus,0.0221,0.2939,0.01,0.6349,positive,positive,False
+40-50,40-49,Right medial frontal cortex,0.0309,0.1417,0.023,0.2746,positive,positive,False
+40-50,40-49,Right middle frontal gyrus,0.0174,0.4082,0.0107,0.6119,positive,positive,False
+40-50,40-49,Right medial orbital gyrus,0.0116,0.5816,-0.004,0.8493,positive,negative,False
+40-50,40-49,Right precentral gyrus medial segment,-0.0059,0.7803,-0.0228,0.2779,negative,negative,True
+40-50,40-49,Right superior frontal gyrus medial segment,0.0226,0.2818,0.0133,0.5275,positive,positive,False
+40-50,40-49,Right opercular part of the inferior frontal gyrus,0.0257,0.2204,0.0183,0.3835,positive,positive,False
+40-50,40-49,Right orbital part of the inferior frontal gyrus,0.0203,0.3337,0.0043,0.8396,positive,positive,False
+40-50,40-49,Right posterior orbital gyrus,0.025,0.235,0.0012,0.9533,positive,positive,False
+40-50,40-49,Right precentral gyrus,0.0263,0.2109,0.0016,0.9397,positive,positive,False
+40-50,40-49,Right subcallosal area,-0.0079,0.7071,-0.0107,0.6113,negative,negative,True
+40-50,40-49,Right superior frontal gyrus,-0.007,0.7373,-0.0042,0.8419,negative,negative,True
+40-50,40-49,Right supplementary motor cortex,-0.0014,0.9478,-0.0097,0.6446,negative,negative,True
+40-50,40-49,Right triangular part of the inferior frontal gyrus,-0.01,0.6355,-0.0078,0.712,negative,negative,True
+40-50,40-49,Left Basal Forebrain,-0.0045,0.8312,-0.011,0.6018,negative,negative,True
+40-50,40-49,Left anterior orbital gyrus,-0.0071,0.7354,-0.0191,0.3623,negative,negative,True
+40-50,40-49,Left central operculum,0.0214,0.3079,0.0046,0.8284,positive,positive,False
+40-50,40-49,Left frontal operculum,-0.0093,0.6596,-0.0055,0.7932,negative,negative,True
+40-50,40-49,Left frontal pole,0.0146,0.4883,0.0093,0.6564,positive,positive,False
+40-50,40-49,Left gyrus rectus,-0.0083,0.6939,-0.0148,0.4811,negative,negative,True
+40-50,40-49,Left lateral orbital gyrus,-0.0346,0.0996,-0.0254,0.2264,negative,negative,True
+40-50,40-49,Left medial frontal cortex,0.0177,0.4002,0.0019,0.928,positive,positive,False
+40-50,40-49,Left middle frontal gyrus,0.0394,0.0606,0.0308,0.143,positive,positive,False
+40-50,40-49,Left medial orbital gyrus,0.0019,0.9273,-0.0114,0.5886,positive,negative,False
+40-50,40-49,Left precentral gyrus medial segment,0.0356,0.0902,0.0072,0.7304,positive,positive,False
+40-50,40-49,Left superior frontal gyrus medial segment,0.0206,0.3258,0.0071,0.7352,positive,positive,False
+40-50,40-49,Left opercular part of the inferior frontal gyrus,0.0051,0.8065,0.0021,0.9208,positive,positive,False
+40-50,40-49,Left orbital part of the inferior frontal gyrus,-0.0001,0.9974,-0.0094,0.6537,negative,negative,True
+40-50,40-49,Left posterior orbital gyrus,-0.0028,0.8928,-0.0092,0.6622,negative,negative,True
+40-50,40-49,Left precentral gyrus,0.0507,0.0158,0.0284,0.1763,positive,positive,False
+40-50,40-49,Left subcallosal area,0.0009,0.9639,-0.0134,0.5225,positive,negative,False
+40-50,40-49,Left superior frontal gyrus,0.0263,0.2112,0.018,0.3911,positive,positive,False
+40-50,40-49,Left supplementary motor cortex,0.0204,0.332,0.0058,0.7809,positive,positive,False
+40-50,40-49,Left triangular part of the inferior frontal gyrus,-0.0089,0.6725,-0.0118,0.5751,negative,negative,True
+40-50,40-49,Right entorhinal area,0.0084,0.6892,0.0002,0.9908,positive,positive,False
+40-50,40-49,Right fusiform gyrus,0.0038,0.8568,0.0063,0.765,positive,positive,False
+40-50,40-49,Right inferior temporal gyrus,0.0211,0.3162,0.016,0.4465,positive,positive,False
+40-50,40-49,Right middle temporal gyrus,0.0322,0.1254,0.0227,0.2803,positive,positive,False
+40-50,40-49,Right parahippocampal gyrus,0.0051,0.8065,0.0016,0.9389,positive,positive,False
+40-50,40-49,Right planum polare,0.0095,0.6509,0.0035,0.8684,positive,positive,False
+40-50,40-49,Right planum temporale,-0.0037,0.8617,-0.0142,0.4982,negative,negative,True
+40-50,40-49,Right superior temporal gyrus,-0.0278,0.1858,-0.012,0.5695,negative,negative,True
+40-50,40-49,Right temporal pole,-0.0013,0.95,0.0003,0.9897,negative,positive,False
+40-50,40-49,Right transverse temporal gyrus,0.0032,0.8788,0.0,0.9994,positive,positive,False
+40-50,40-49,Left entorhinal area,-0.0144,0.4933,-0.0078,0.7112,negative,negative,True
+40-50,40-49,Left fusiform gyrus,0.0244,0.2447,0.0029,0.8916,positive,positive,False
+40-50,40-49,Left inferior temporal gyrus,0.006,0.7754,-0.0028,0.8953,positive,negative,False
+40-50,40-49,Left middle temporal gyrus,0.0372,0.0765,0.0309,0.1413,positive,positive,False
+40-50,40-49,Left parahippocampal gyrus,0.0301,0.1518,0.0151,0.4734,positive,positive,False
+40-50,40-49,Left planum polare,0.0153,0.4667,0.0043,0.8365,positive,positive,False
+40-50,40-49,Left planum temporale,-0.0039,0.8539,0.0074,0.7249,negative,positive,False
+40-50,40-49,Left superior temporal gyrus,-0.006,0.774,-0.0051,0.81,negative,negative,True
+40-50,40-49,Left temporal pole,0.007,0.7383,0.0041,0.8449,positive,positive,False
+40-50,40-49,Left transverse temporal gyrus,-0.0057,0.7876,0.0083,0.6912,negative,positive,False
+40-50,40-49,Right angular gyrus,0.0265,0.2071,-0.0011,0.9599,positive,negative,False
+40-50,40-49,Right postcentral gyrus medial segment,0.0034,0.8721,-0.0145,0.4913,positive,negative,False
+40-50,40-49,Right precuneus,0.0016,0.9397,-0.0136,0.5183,positive,negative,False
+40-50,40-49,Right parietal operculum,-0.0143,0.4972,-0.0238,0.2566,negative,negative,True
+40-50,40-49,Right postcentral gyrus,0.0233,0.2675,0.0103,0.6237,positive,positive,False
+40-50,40-49,Right supramarginal gyrus,-0.0075,0.7199,-0.0164,0.4346,negative,negative,True
+40-50,40-49,Right superior parietal lobule,0.0083,0.6931,0.0062,0.7678,positive,positive,False
+40-50,40-49,Left angular gyrus,0.0013,0.9504,-0.0027,0.8982,positive,negative,False
+40-50,40-49,Left postcentral gyrus medial segment,0.0289,0.1688,0.0124,0.5545,positive,positive,False
+40-50,40-49,Left precuneus,-0.0146,0.4865,-0.0155,0.4596,negative,negative,True
+40-50,40-49,Left parietal operculum,-0.0049,0.8151,-0.0034,0.8722,negative,negative,True
+40-50,40-49,Left postcentral gyrus,0.0297,0.1575,0.0071,0.7344,positive,positive,False
+40-50,40-49,Left supramarginal gyrus,-0.0008,0.9702,-0.0048,0.8178,negative,negative,True
+40-50,40-49,Left superior parietal lobule,-0.0376,0.0737,-0.0256,0.2234,negative,negative,True
+40-50,40-49,Right calcarine cortex,0.0111,0.5985,-0.0085,0.6841,positive,negative,False
+40-50,40-49,Right cuneus,0.0154,0.4623,-0.0144,0.4937,positive,negative,False
+40-50,40-49,Right inferior occipital gyrus,-0.0031,0.8812,-0.0068,0.7475,negative,negative,True
+40-50,40-49,Right lingual gyrus,-0.0111,0.596,-0.0064,0.7614,negative,negative,True
+40-50,40-49,Right middle occipital gyrus,-0.007,0.7397,-0.0021,0.922,negative,negative,True
+40-50,40-49,Right occipital pole,-0.0164,0.4345,-0.0109,0.6032,negative,negative,True
+40-50,40-49,Right occipital fusiform gyrus,0.0038,0.8548,-0.0106,0.6132,positive,negative,False
+40-50,40-49,Right superior occipital gyrus,-0.0056,0.7886,0.0012,0.9559,negative,positive,False
+40-50,40-49,Left calcarine cortex,-0.0018,0.9302,-0.0129,0.5407,negative,negative,True
+40-50,40-49,Left cuneus,0.0117,0.5788,-0.0033,0.8741,positive,negative,False
+40-50,40-49,Left inferior occipital gyrus,-0.0032,0.8808,-0.0094,0.6535,negative,negative,True
+40-50,40-49,Left lingual gyrus,0.0033,0.8756,-0.0008,0.9708,positive,negative,False
+40-50,40-49,Left middle occipital gyrus,-0.0058,0.7809,0.0027,0.8988,negative,positive,False
+40-50,40-49,Left occipital pole,-0.0285,0.1752,-0.0242,0.2488,negative,negative,True
+40-50,40-49,Left occipital fusiform gyrus,-0.0099,0.6371,-0.0129,0.5387,negative,negative,True
+40-50,40-49,Left superior occipital gyrus,-0.0361,0.0856,-0.027,0.1993,negative,negative,True
+40-50,40-49,Right anterior cingulate gyrus,0.0261,0.2135,0.0114,0.588,positive,positive,False
+40-50,40-49,Right middle cingulate gyrus,0.0279,0.1843,0.0043,0.8362,positive,positive,False
+40-50,40-49,Right posterior cingulate gyrus,-0.0069,0.7425,-0.016,0.4476,negative,negative,True
+40-50,40-49,Left anterior cingulate gyrus,0.022,0.2941,0.0087,0.6777,positive,positive,False
+40-50,40-49,Left middle cingulate gyrus,0.0385,0.0666,0.0234,0.2664,positive,positive,False
+40-50,40-49,Left posterior cingulate gyrus,0.0129,0.5407,0.0019,0.9294,positive,positive,False
+40-50,40-49,Right anterior insula,-0.0153,0.4654,-0.0269,0.2002,negative,negative,True
+40-50,40-49,Right posterior insula,-0.0169,0.4207,-0.0133,0.5283,negative,negative,True
+40-50,40-49,Left anterior insula,-0.0092,0.6616,-0.0187,0.3745,negative,negative,True
+40-50,40-49,Left posterior insula,-0.0127,0.5447,-0.0069,0.7438,negative,negative,True
+50-60,50-59,Right Basal Forebrain,0.0023,0.8966,0.0024,0.8959,positive,positive,False
+50-60,50-59,Right anterior orbital gyrus,-0.0197,0.2729,-0.0095,0.5966,negative,negative,True
+50-60,50-59,Right central operculum,0.01,0.5782,0.0218,0.2241,positive,positive,False
+50-60,50-59,Right frontal operculum,0.0208,0.2463,0.0171,0.3417,positive,positive,False
+50-60,50-59,Right frontal pole,0.0041,0.818,0.0104,0.5617,positive,positive,False
+50-60,50-59,Right gyrus rectus,-0.0157,0.3817,-0.0023,0.8968,negative,negative,True
+50-60,50-59,Right lateral orbital gyrus,-0.0504,0.005,-0.0305,0.0898,negative,negative,True
+50-60,50-59,Right medial frontal cortex,-0.0193,0.2837,-0.0087,0.6298,negative,negative,True
+50-60,50-59,Right middle frontal gyrus,0.0245,0.1732,0.0237,0.1882,positive,positive,False
+50-60,50-59,Right medial orbital gyrus,-0.0039,0.8261,-0.0003,0.9877,negative,negative,True
+50-60,50-59,Right precentral gyrus medial segment,0.0084,0.6414,0.0072,0.6896,positive,positive,False
+50-60,50-59,Right superior frontal gyrus medial segment,-0.016,0.3747,-0.014,0.4364,negative,negative,True
+50-60,50-59,Right opercular part of the inferior frontal gyrus,0.0077,0.6686,0.0018,0.9186,positive,positive,False
+50-60,50-59,Right orbital part of the inferior frontal gyrus,-0.0113,0.5278,-0.002,0.912,negative,negative,True
+50-60,50-59,Right posterior orbital gyrus,-0.0296,0.0993,-0.0154,0.3909,negative,negative,True
+50-60,50-59,Right precentral gyrus,0.0141,0.4324,-0.0,0.9999,positive,negative,False
+50-60,50-59,Right subcallosal area,-0.0044,0.8061,0.0011,0.9534,negative,positive,False
+50-60,50-59,Right superior frontal gyrus,-0.0278,0.1222,-0.0223,0.2141,negative,negative,True
+50-60,50-59,Right supplementary motor cortex,0.0037,0.8363,0.0013,0.9404,positive,positive,False
+50-60,50-59,Right triangular part of the inferior frontal gyrus,0.0169,0.3477,0.0034,0.8496,positive,positive,False
+50-60,50-59,Left Basal Forebrain,0.0074,0.6817,0.0021,0.9057,positive,positive,False
+50-60,50-59,Left anterior orbital gyrus,0.0035,0.8438,0.0008,0.964,positive,positive,False
+50-60,50-59,Left central operculum,-0.0222,0.2175,-0.0033,0.8542,negative,negative,True
+50-60,50-59,Left frontal operculum,-0.0302,0.0933,-0.0102,0.5714,negative,negative,True
+50-60,50-59,Left frontal pole,-0.0145,0.4206,-0.0016,0.9299,negative,negative,True
+50-60,50-59,Left gyrus rectus,-0.0249,0.1663,-0.0075,0.6756,negative,negative,True
+50-60,50-59,Left lateral orbital gyrus,-0.024,0.1818,-0.0118,0.5119,negative,negative,True
+50-60,50-59,Left medial frontal cortex,0.0103,0.5665,0.0138,0.4422,positive,positive,False
+50-60,50-59,Left middle frontal gyrus,0.0139,0.4408,0.0034,0.8483,positive,positive,False
+50-60,50-59,Left medial orbital gyrus,-0.0254,0.1572,-0.0141,0.432,negative,negative,True
+50-60,50-59,Left precentral gyrus medial segment,0.0398,0.0268,0.0291,0.1058,positive,positive,False
+50-60,50-59,Left superior frontal gyrus medial segment,-0.0167,0.3521,-0.0002,0.99,negative,negative,True
+50-60,50-59,Left opercular part of the inferior frontal gyrus,-0.0116,0.52,-0.0082,0.65,negative,negative,True
+50-60,50-59,Left orbital part of the inferior frontal gyrus,-0.0145,0.4202,-0.0024,0.8925,negative,negative,True
+50-60,50-59,Left posterior orbital gyrus,-0.0158,0.3807,-0.015,0.4039,negative,negative,True
+50-60,50-59,Left precentral gyrus,0.0083,0.6443,0.0069,0.7005,positive,positive,False
+50-60,50-59,Left subcallosal area,0.0013,0.9444,0.0099,0.5805,positive,positive,False
+50-60,50-59,Left superior frontal gyrus,-0.0324,0.0715,-0.0168,0.3495,negative,negative,True
+50-60,50-59,Left supplementary motor cortex,-0.0045,0.8003,0.0067,0.7078,negative,positive,False
+50-60,50-59,Left triangular part of the inferior frontal gyrus,-0.0023,0.8971,-0.005,0.7822,negative,negative,True
+50-60,50-59,Right entorhinal area,-0.012,0.5033,-0.0047,0.7916,negative,negative,True
+50-60,50-59,Right fusiform gyrus,-0.0123,0.4923,0.0062,0.7291,negative,positive,False
+50-60,50-59,Right inferior temporal gyrus,-0.0206,0.2526,-0.009,0.6158,negative,negative,True
+50-60,50-59,Right middle temporal gyrus,-0.0277,0.1229,-0.0043,0.8124,negative,negative,True
+50-60,50-59,Right parahippocampal gyrus,0.0081,0.6506,-0.0002,0.9907,positive,negative,False
+50-60,50-59,Right planum polare,0.0127,0.4814,0.0185,0.3033,positive,positive,False
+50-60,50-59,Right planum temporale,-0.0018,0.9196,-0.0009,0.9598,negative,negative,True
+50-60,50-59,Right superior temporal gyrus,0.0097,0.5881,0.0159,0.3774,positive,positive,False
+50-60,50-59,Right temporal pole,-0.0021,0.9058,0.01,0.5768,negative,positive,False
+50-60,50-59,Right transverse temporal gyrus,0.0027,0.882,0.0017,0.9233,positive,positive,False
+50-60,50-59,Left entorhinal area,-0.0271,0.1321,-0.0147,0.4125,negative,negative,True
+50-60,50-59,Left fusiform gyrus,-0.0033,0.8533,0.0137,0.4466,negative,positive,False
+50-60,50-59,Left inferior temporal gyrus,0.0092,0.6076,0.0194,0.2798,positive,positive,False
+50-60,50-59,Left middle temporal gyrus,0.0053,0.7688,0.0083,0.6445,positive,positive,False
+50-60,50-59,Left parahippocampal gyrus,0.0121,0.5,0.0082,0.6475,positive,positive,False
+50-60,50-59,Left planum polare,0.0077,0.6678,-0.0014,0.9364,positive,negative,False
+50-60,50-59,Left planum temporale,0.0018,0.9191,0.0054,0.7629,positive,positive,False
+50-60,50-59,Left superior temporal gyrus,0.0125,0.4858,0.017,0.3438,positive,positive,False
+50-60,50-59,Left temporal pole,-0.0078,0.6656,0.0052,0.7712,negative,positive,False
+50-60,50-59,Left transverse temporal gyrus,0.0156,0.3851,0.0062,0.7306,positive,positive,False
+50-60,50-59,Right angular gyrus,-0.0231,0.1989,-0.0019,0.9155,negative,negative,True
+50-60,50-59,Right postcentral gyrus medial segment,-0.0034,0.8502,0.0029,0.8699,negative,positive,False
+50-60,50-59,Right precuneus,-0.0257,0.1522,-0.0129,0.4714,negative,negative,True
+50-60,50-59,Right parietal operculum,-0.0113,0.5284,-0.0032,0.8577,negative,negative,True
+50-60,50-59,Right postcentral gyrus,0.0061,0.7356,0.0091,0.613,positive,positive,False
+50-60,50-59,Right supramarginal gyrus,-0.0055,0.7612,0.0114,0.5244,negative,positive,False
+50-60,50-59,Right superior parietal lobule,-0.0222,0.2167,-0.0195,0.2768,negative,negative,True
+50-60,50-59,Left angular gyrus,-0.0284,0.1143,-0.0089,0.6191,negative,negative,True
+50-60,50-59,Left postcentral gyrus medial segment,-0.0019,0.9143,-0.0056,0.757,negative,negative,True
+50-60,50-59,Left precuneus,-0.0214,0.2339,-0.0127,0.4806,negative,negative,True
+50-60,50-59,Left parietal operculum,0.0058,0.7451,0.0068,0.707,positive,positive,False
+50-60,50-59,Left postcentral gyrus,0.0075,0.6779,0.0158,0.3806,positive,positive,False
+50-60,50-59,Left supramarginal gyrus,-0.0183,0.3092,-0.0035,0.8452,negative,negative,True
+50-60,50-59,Left superior parietal lobule,-0.023,0.2003,-0.0218,0.2242,negative,negative,True
+50-60,50-59,Right calcarine cortex,-0.0152,0.3968,-0.0084,0.6396,negative,negative,True
+50-60,50-59,Right cuneus,-0.0077,0.6699,0.0056,0.756,negative,positive,False
+50-60,50-59,Right inferior occipital gyrus,-0.037,0.0394,-0.0168,0.349,negative,negative,True
+50-60,50-59,Right lingual gyrus,-0.006,0.7376,0.0008,0.9662,negative,positive,False
+50-60,50-59,Right middle occipital gyrus,-0.0178,0.3221,-0.0071,0.6923,negative,negative,True
+50-60,50-59,Right occipital pole,-0.0236,0.1883,-0.0161,0.3703,negative,negative,True
+50-60,50-59,Right occipital fusiform gyrus,-0.026,0.1487,-0.0087,0.6295,negative,negative,True
+50-60,50-59,Right superior occipital gyrus,-0.0088,0.6242,-0.0102,0.5717,negative,negative,True
+50-60,50-59,Left calcarine cortex,-0.0339,0.0593,-0.0188,0.2945,negative,negative,True
+50-60,50-59,Left cuneus,-0.0216,0.2298,-0.0047,0.7954,negative,negative,True
+50-60,50-59,Left inferior occipital gyrus,-0.0348,0.0529,-0.0192,0.2854,negative,negative,True
+50-60,50-59,Left lingual gyrus,-0.0093,0.6046,0.0008,0.9644,negative,positive,False
+50-60,50-59,Left middle occipital gyrus,-0.0627,0.0005,-0.0297,0.0986,negative,negative,True
+50-60,50-59,Left occipital pole,-0.0467,0.0094,-0.0182,0.311,negative,negative,True
+50-60,50-59,Left occipital fusiform gyrus,-0.0258,0.1505,-0.0148,0.4114,negative,negative,True
+50-60,50-59,Left superior occipital gyrus,-0.0334,0.0633,-0.0158,0.3796,negative,negative,True
+50-60,50-59,Right anterior cingulate gyrus,0.0024,0.8944,0.0042,0.8136,positive,positive,False
+50-60,50-59,Right middle cingulate gyrus,0.0136,0.45,0.0245,0.1721,positive,positive,False
+50-60,50-59,Right posterior cingulate gyrus,-0.0088,0.6257,-0.0027,0.8813,negative,negative,True
+50-60,50-59,Left anterior cingulate gyrus,0.0054,0.7655,0.012,0.5057,positive,positive,False
+50-60,50-59,Left middle cingulate gyrus,0.0208,0.2476,0.022,0.2219,positive,positive,False
+50-60,50-59,Left posterior cingulate gyrus,-0.0225,0.2114,-0.0082,0.6471,negative,negative,True
+50-60,50-59,Right anterior insula,-0.0112,0.5332,-0.0051,0.7747,negative,negative,True
+50-60,50-59,Right posterior insula,0.0076,0.6724,0.0108,0.5479,positive,positive,False
+50-60,50-59,Left anterior insula,-0.0142,0.4308,-0.0027,0.8794,negative,negative,True
+50-60,50-59,Left posterior insula,0.0035,0.8463,0.0025,0.8895,positive,positive,False
+60-70,60-69,Right Basal Forebrain,-0.0117,0.5822,0.0231,0.2771,negative,positive,False
+60-70,60-69,Right anterior orbital gyrus,-0.0356,0.0928,-0.0165,0.4357,negative,negative,True
+60-70,60-69,Right central operculum,-0.0199,0.3477,-0.0073,0.7324,negative,negative,True
+60-70,60-69,Right frontal operculum,-0.0048,0.8213,-0.0179,0.3989,negative,negative,True
+60-70,60-69,Right frontal pole,-0.0392,0.0646,-0.006,0.777,negative,negative,True
+60-70,60-69,Right gyrus rectus,-0.0286,0.1782,0.0181,0.3936,negative,positive,False
+60-70,60-69,Right lateral orbital gyrus,0.0151,0.4772,0.0099,0.64,positive,positive,False
+60-70,60-69,Right medial frontal cortex,-0.0353,0.096,-0.0002,0.9935,negative,negative,True
+60-70,60-69,Right middle frontal gyrus,-0.055,0.0094,-0.0414,0.0508,negative,negative,True
+60-70,60-69,Right medial orbital gyrus,-0.023,0.2788,-0.0027,0.8969,negative,negative,True
+60-70,60-69,Right precentral gyrus medial segment,0.0293,0.1676,0.0221,0.2967,positive,positive,False
+60-70,60-69,Right superior frontal gyrus medial segment,-0.0334,0.1148,-0.0133,0.5294,negative,negative,True
+60-70,60-69,Right opercular part of the inferior frontal gyrus,-0.0066,0.7568,-0.0205,0.3332,negative,negative,True
+60-70,60-69,Right orbital part of the inferior frontal gyrus,-0.0186,0.3804,-0.0149,0.4833,negative,negative,True
+60-70,60-69,Right posterior orbital gyrus,0.0155,0.4639,-0.0002,0.9931,positive,negative,False
+60-70,60-69,Right precentral gyrus,0.0083,0.6963,0.0239,0.2602,positive,positive,False
+60-70,60-69,Right subcallosal area,0.0055,0.7951,0.0301,0.1563,positive,positive,False
+60-70,60-69,Right superior frontal gyrus,-0.0296,0.1623,-0.0127,0.5495,negative,negative,True
+60-70,60-69,Right supplementary motor cortex,0.0021,0.9199,0.0028,0.8954,positive,positive,False
+60-70,60-69,Right triangular part of the inferior frontal gyrus,-0.0325,0.1259,-0.0208,0.3278,negative,negative,True
+60-70,60-69,Left Basal Forebrain,-0.0162,0.4455,-0.0176,0.4072,negative,negative,True
+60-70,60-69,Left anterior orbital gyrus,-0.0302,0.1542,-0.0216,0.3077,negative,negative,True
+60-70,60-69,Left central operculum,-0.0173,0.4136,-0.0111,0.6011,negative,negative,True
+60-70,60-69,Left frontal operculum,-0.04,0.059,-0.0361,0.0887,negative,negative,True
+60-70,60-69,Left frontal pole,-0.0486,0.022,-0.0179,0.3979,negative,negative,True
+60-70,60-69,Left gyrus rectus,-0.0484,0.0224,-0.0301,0.1553,negative,negative,True
+60-70,60-69,Left lateral orbital gyrus,0.0005,0.9808,0.0006,0.9777,positive,positive,False
+60-70,60-69,Left medial frontal cortex,-0.0435,0.0402,-0.0336,0.1133,negative,negative,True
+60-70,60-69,Left middle frontal gyrus,-0.0277,0.1914,-0.0295,0.1644,negative,negative,True
+60-70,60-69,Left medial orbital gyrus,-0.0216,0.3091,-0.0375,0.0769,negative,negative,True
+60-70,60-69,Left precentral gyrus medial segment,0.0316,0.1357,0.0099,0.6392,positive,positive,False
+60-70,60-69,Left superior frontal gyrus medial segment,-0.0386,0.0684,-0.0208,0.3263,negative,negative,True
+60-70,60-69,Left opercular part of the inferior frontal gyrus,-0.0075,0.7231,-0.0238,0.2613,negative,negative,True
+60-70,60-69,Left orbital part of the inferior frontal gyrus,-0.0196,0.3545,-0.017,0.4227,negative,negative,True
+60-70,60-69,Left posterior orbital gyrus,0.0097,0.649,0.0025,0.9052,positive,positive,False
+60-70,60-69,Left precentral gyrus,0.0018,0.9318,-0.0095,0.6529,positive,negative,False
+60-70,60-69,Left subcallosal area,-0.0222,0.2958,-0.0146,0.4924,negative,negative,True
+60-70,60-69,Left superior frontal gyrus,-0.0046,0.8296,-0.0185,0.3834,negative,negative,True
+60-70,60-69,Left supplementary motor cortex,0.0133,0.5318,-0.0114,0.591,positive,negative,False
+60-70,60-69,Left triangular part of the inferior frontal gyrus,-0.037,0.0807,-0.0287,0.1765,negative,negative,True
+60-70,60-69,Right entorhinal area,-0.0156,0.4625,-0.0158,0.4572,negative,negative,True
+60-70,60-69,Right fusiform gyrus,0.0048,0.8216,-0.0205,0.3344,positive,negative,False
+60-70,60-69,Right inferior temporal gyrus,-0.0289,0.1729,-0.0273,0.1974,negative,negative,True
+60-70,60-69,Right middle temporal gyrus,-0.0143,0.5016,-0.0249,0.2403,negative,negative,True
+60-70,60-69,Right parahippocampal gyrus,-0.0137,0.5171,-0.0068,0.748,negative,negative,True
+60-70,60-69,Right planum polare,-0.0203,0.3383,-0.0129,0.5424,negative,negative,True
+60-70,60-69,Right planum temporale,-0.0228,0.2819,-0.0203,0.3389,negative,negative,True
+60-70,60-69,Right superior temporal gyrus,0.0229,0.2794,-0.0001,0.9946,positive,negative,False
+60-70,60-69,Right temporal pole,0.0004,0.9844,-0.0016,0.9405,positive,negative,False
+60-70,60-69,Right transverse temporal gyrus,-0.045,0.0338,-0.0219,0.3009,negative,negative,True
+60-70,60-69,Left entorhinal area,0.0173,0.4149,-0.0041,0.8479,positive,negative,False
+60-70,60-69,Left fusiform gyrus,0.0049,0.8161,-0.0045,0.8319,positive,negative,False
+60-70,60-69,Left inferior temporal gyrus,0.0036,0.8653,-0.0091,0.6674,positive,negative,False
+60-70,60-69,Left middle temporal gyrus,-0.0218,0.3047,-0.0106,0.6178,negative,negative,True
+60-70,60-69,Left parahippocampal gyrus,-0.0041,0.8475,-0.0158,0.4552,negative,negative,True
+60-70,60-69,Left planum polare,-0.0074,0.7259,-0.0061,0.7735,negative,negative,True
+60-70,60-69,Left planum temporale,-0.0115,0.5864,0.0008,0.9688,negative,positive,False
+60-70,60-69,Left superior temporal gyrus,-0.0197,0.3526,-0.0207,0.3295,negative,negative,True
+60-70,60-69,Left temporal pole,0.0228,0.283,0.0023,0.9138,positive,positive,False
+60-70,60-69,Left transverse temporal gyrus,-0.0364,0.0856,-0.0112,0.5974,negative,negative,True
+60-70,60-69,Right angular gyrus,0.0015,0.9421,-0.0163,0.4413,positive,negative,False
+60-70,60-69,Right postcentral gyrus medial segment,0.0323,0.1281,0.0359,0.0904,positive,positive,False
+60-70,60-69,Right precuneus,-0.0087,0.681,0.0558,0.0085,negative,positive,False
+60-70,60-69,Right parietal operculum,-0.0265,0.2111,-0.0225,0.2888,negative,negative,True
+60-70,60-69,Right postcentral gyrus,0.002,0.926,0.0153,0.4718,positive,positive,False
+60-70,60-69,Right supramarginal gyrus,0.0103,0.6257,-0.0037,0.8609,positive,negative,False
+60-70,60-69,Right superior parietal lobule,-0.0102,0.6303,0.0874,0.0,negative,positive,False
+60-70,60-69,Left angular gyrus,0.0133,0.5306,0.009,0.6711,positive,positive,False
+60-70,60-69,Left postcentral gyrus medial segment,0.026,0.2197,0.0007,0.9724,positive,positive,False
+60-70,60-69,Left precuneus,0.0068,0.7477,-0.0153,0.4706,positive,negative,False
+60-70,60-69,Left parietal operculum,-0.0132,0.5328,0.0017,0.9378,negative,positive,False
+60-70,60-69,Left postcentral gyrus,0.0224,0.2909,-0.0014,0.9478,positive,negative,False
+60-70,60-69,Left supramarginal gyrus,0.0137,0.5171,-0.0055,0.7963,positive,negative,False
+60-70,60-69,Left superior parietal lobule,-0.0071,0.7388,-0.0274,0.1956,negative,negative,True
+60-70,60-69,Right calcarine cortex,0.007,0.7422,0.0431,0.0419,positive,positive,False
+60-70,60-69,Right cuneus,-0.0092,0.6645,0.045,0.0338,negative,positive,False
+60-70,60-69,Right inferior occipital gyrus,-0.0111,0.6001,-0.0043,0.8386,negative,negative,True
+60-70,60-69,Right lingual gyrus,0.0075,0.7222,0.0517,0.0147,positive,positive,False
+60-70,60-69,Right middle occipital gyrus,0.0144,0.4979,0.0156,0.4628,positive,positive,False
+60-70,60-69,Right occipital pole,0.0033,0.8756,0.0419,0.0484,positive,positive,False
+60-70,60-69,Right occipital fusiform gyrus,-0.0125,0.5567,-0.0148,0.4849,negative,negative,True
+60-70,60-69,Right superior occipital gyrus,-0.0043,0.8393,0.0943,0.0,negative,positive,False
+60-70,60-69,Left calcarine cortex,0.0002,0.9943,-0.0042,0.8427,positive,negative,False
+60-70,60-69,Left cuneus,-0.0107,0.6155,-0.0111,0.5999,negative,negative,True
+60-70,60-69,Left inferior occipital gyrus,-0.0051,0.81,0.0059,0.7824,negative,positive,False
+60-70,60-69,Left lingual gyrus,-0.0098,0.6426,-0.0087,0.6814,negative,negative,True
+60-70,60-69,Left middle occipital gyrus,-0.0039,0.854,0.0074,0.726,negative,positive,False
+60-70,60-69,Left occipital pole,0.0033,0.8749,0.0148,0.4845,positive,positive,False
+60-70,60-69,Left occipital fusiform gyrus,0.0046,0.83,-0.0019,0.9292,positive,negative,False
+60-70,60-69,Left superior occipital gyrus,-0.0224,0.2905,-0.0077,0.7169,negative,negative,True
+60-70,60-69,Right anterior cingulate gyrus,0.0219,0.3015,0.0252,0.2342,positive,positive,False
+60-70,60-69,Right middle cingulate gyrus,0.0414,0.051,0.0287,0.1761,positive,positive,False
+60-70,60-69,Right posterior cingulate gyrus,0.0187,0.3786,0.0917,0.0,positive,positive,False
+60-70,60-69,Left anterior cingulate gyrus,-0.0006,0.9771,0.001,0.9623,negative,positive,False
+60-70,60-69,Left middle cingulate gyrus,0.0274,0.196,-0.0075,0.7237,positive,negative,False
+60-70,60-69,Left posterior cingulate gyrus,0.0145,0.4957,-0.0106,0.6176,positive,negative,False
+60-70,60-69,Right anterior insula,-0.0321,0.1297,-0.0201,0.3432,negative,negative,True
+60-70,60-69,Right posterior insula,-0.0103,0.6273,-0.0041,0.8463,negative,negative,True
+60-70,60-69,Left anterior insula,-0.0276,0.1935,-0.0233,0.2721,negative,negative,True
+60-70,60-69,Left posterior insula,-0.0054,0.7972,0.0079,0.7079,negative,positive,False
+30-70,30-69,Right Basal Forebrain,0.0192,0.0824,-0.005,0.6537,positive,negative,False
+30-70,30-69,Right anterior orbital gyrus,0.0184,0.0969,0.0097,0.3812,positive,positive,False
+30-70,30-69,Right central operculum,0.0307,0.0055,0.0047,0.6723,positive,positive,False
+30-70,30-69,Right frontal operculum,0.0384,0.0005,0.017,0.1234,positive,positive,False
+30-70,30-69,Right frontal pole,0.0184,0.0971,0.0058,0.5993,positive,positive,False
+30-70,30-69,Right gyrus rectus,0.002,0.8581,-0.0044,0.688,positive,negative,False
+30-70,30-69,Right lateral orbital gyrus,0.0181,0.1028,-0.0019,0.8653,positive,negative,False
+30-70,30-69,Right medial frontal cortex,0.0218,0.0485,0.0048,0.6651,positive,positive,False
+30-70,30-69,Right middle frontal gyrus,0.0335,0.0024,0.0086,0.4387,positive,positive,False
+30-70,30-69,Right medial orbital gyrus,0.0206,0.0622,0.0002,0.9846,positive,positive,False
+30-70,30-69,Right precentral gyrus medial segment,0.0179,0.105,-0.0008,0.9439,positive,negative,False
+30-70,30-69,Right superior frontal gyrus medial segment,0.024,0.0302,0.0099,0.3732,positive,positive,False
+30-70,30-69,Right opercular part of the inferior frontal gyrus,0.0368,0.0009,0.0078,0.482,positive,positive,False
+30-70,30-69,Right orbital part of the inferior frontal gyrus,0.0245,0.0267,0.0022,0.8398,positive,positive,False
+30-70,30-69,Right posterior orbital gyrus,0.0306,0.0057,0.0015,0.8903,positive,positive,False
+30-70,30-69,Right precentral gyrus,0.0429,0.0001,0.0076,0.495,positive,positive,False
+30-70,30-69,Right subcallosal area,0.0233,0.0356,-0.0051,0.6447,positive,negative,False
+30-70,30-69,Right superior frontal gyrus,0.0079,0.4754,-0.0107,0.3355,positive,negative,False
+30-70,30-69,Right supplementary motor cortex,0.0236,0.0333,0.0021,0.8513,positive,positive,False
+30-70,30-69,Right triangular part of the inferior frontal gyrus,0.0208,0.0608,-0.003,0.7831,positive,negative,False
+30-70,30-69,Left Basal Forebrain,0.023,0.0379,-0.0062,0.5755,positive,negative,False
+30-70,30-69,Left anterior orbital gyrus,0.0186,0.0929,0.0028,0.8028,positive,positive,False
+30-70,30-69,Left central operculum,0.0201,0.0688,-0.0019,0.8644,positive,negative,False
+30-70,30-69,Left frontal operculum,0.0094,0.3965,-0.0035,0.7537,positive,negative,False
+30-70,30-69,Left frontal pole,0.0146,0.1877,0.0098,0.3778,positive,positive,False
+30-70,30-69,Left gyrus rectus,-0.001,0.9307,-0.0034,0.7574,negative,negative,True
+30-70,30-69,Left lateral orbital gyrus,0.0109,0.3249,-0.0004,0.9737,positive,negative,False
+30-70,30-69,Left medial frontal cortex,0.0242,0.0288,0.0127,0.2506,positive,positive,False
+30-70,30-69,Left middle frontal gyrus,0.0434,0.0001,0.0192,0.0829,positive,positive,False
+30-70,30-69,Left medial orbital gyrus,0.0102,0.3576,-0.0046,0.6757,positive,negative,False
+30-70,30-69,Left precentral gyrus medial segment,0.0452,0.0,0.0237,0.032,positive,positive,False
+30-70,30-69,Left superior frontal gyrus medial segment,0.0181,0.1017,0.0029,0.7917,positive,positive,False
+30-70,30-69,Left opercular part of the inferior frontal gyrus,0.0272,0.0141,-0.0032,0.7753,positive,negative,False
+30-70,30-69,Left orbital part of the inferior frontal gyrus,0.0185,0.0952,0.0013,0.9071,positive,positive,False
+30-70,30-69,Left posterior orbital gyrus,0.0272,0.0139,-0.002,0.8549,positive,negative,False
+30-70,30-69,Left precentral gyrus,0.0462,0.0,0.0081,0.4631,positive,positive,False
+30-70,30-69,Left subcallosal area,0.0213,0.054,-0.0023,0.8369,positive,negative,False
+30-70,30-69,Left superior frontal gyrus,0.0204,0.0656,0.0014,0.9003,positive,positive,False
+30-70,30-69,Left supplementary motor cortex,0.0259,0.0193,0.0034,0.7556,positive,positive,False
+30-70,30-69,Left triangular part of the inferior frontal gyrus,0.0173,0.1183,-0.0019,0.8609,positive,negative,False
+30-70,30-69,Right entorhinal area,-0.0042,0.7014,0.003,0.7898,negative,positive,False
+30-70,30-69,Right fusiform gyrus,0.0136,0.2189,-0.009,0.4159,positive,negative,False
+30-70,30-69,Right inferior temporal gyrus,0.0056,0.611,-0.0066,0.5522,positive,negative,False
+30-70,30-69,Right middle temporal gyrus,0.0297,0.0073,0.0077,0.4878,positive,positive,False
+30-70,30-69,Right parahippocampal gyrus,-0.0009,0.9319,0.0002,0.9828,negative,positive,False
+30-70,30-69,Right planum polare,0.0391,0.0004,0.0142,0.2005,positive,positive,False
+30-70,30-69,Right planum temporale,0.0237,0.0319,-0.0062,0.578,positive,negative,False
+30-70,30-69,Right superior temporal gyrus,0.0215,0.0525,-0.0095,0.3895,positive,negative,False
+30-70,30-69,Right temporal pole,0.0197,0.0752,0.0027,0.8048,positive,positive,False
+30-70,30-69,Right transverse temporal gyrus,0.0326,0.0033,-0.0006,0.9603,positive,negative,False
+30-70,30-69,Left entorhinal area,-0.0108,0.3294,-0.003,0.783,negative,negative,True
+30-70,30-69,Left fusiform gyrus,0.0228,0.0391,0.0005,0.9607,positive,positive,False
+30-70,30-69,Left inferior temporal gyrus,0.0127,0.2507,-0.0033,0.7628,positive,negative,False
+30-70,30-69,Left middle temporal gyrus,0.0361,0.0011,0.0058,0.6019,positive,positive,False
+30-70,30-69,Left parahippocampal gyrus,0.012,0.279,0.0066,0.5497,positive,positive,False
+30-70,30-69,Left planum polare,0.0377,0.0006,0.0047,0.6727,positive,positive,False
+30-70,30-69,Left planum temporale,0.0299,0.0068,0.0054,0.6261,positive,positive,False
+30-70,30-69,Left superior temporal gyrus,0.0304,0.006,0.0042,0.7051,positive,positive,False
+30-70,30-69,Left temporal pole,0.0185,0.0949,0.0052,0.6411,positive,positive,False
+30-70,30-69,Left transverse temporal gyrus,0.0364,0.001,0.001,0.9282,positive,positive,False
+30-70,30-69,Right angular gyrus,0.0203,0.0666,-0.0048,0.6615,positive,negative,False
+30-70,30-69,Right postcentral gyrus medial segment,0.0034,0.7576,-0.0046,0.6806,positive,negative,False
+30-70,30-69,Right precuneus,0.0019,0.861,-0.0143,0.1952,positive,negative,False
+30-70,30-69,Right parietal operculum,0.0091,0.4091,-0.0051,0.6449,positive,negative,False
+30-70,30-69,Right postcentral gyrus,0.031,0.0051,0.0015,0.8903,positive,positive,False
+30-70,30-69,Right supramarginal gyrus,0.0238,0.0314,-0.0092,0.4056,positive,negative,False
+30-70,30-69,Right superior parietal lobule,0.0111,0.3149,-0.0012,0.9151,positive,negative,False
+30-70,30-69,Left angular gyrus,0.0157,0.1547,-0.0084,0.4488,positive,negative,False
+30-70,30-69,Left postcentral gyrus medial segment,0.0099,0.3727,0.0046,0.6747,positive,positive,False
+30-70,30-69,Left precuneus,0.0015,0.8904,-0.0171,0.1216,positive,negative,False
+30-70,30-69,Left parietal operculum,0.0225,0.0423,0.0035,0.7506,positive,positive,False
+30-70,30-69,Left postcentral gyrus,0.0377,0.0006,0.0031,0.7765,positive,positive,False
+30-70,30-69,Left supramarginal gyrus,0.0238,0.0315,-0.0066,0.5511,positive,negative,False
+30-70,30-69,Left superior parietal lobule,-0.0045,0.6844,-0.0207,0.0609,negative,negative,True
+30-70,30-69,Right calcarine cortex,0.0164,0.1382,-0.001,0.9266,positive,negative,False
+30-70,30-69,Right cuneus,0.0104,0.3489,-0.0018,0.8714,positive,negative,False
+30-70,30-69,Right inferior occipital gyrus,-0.0064,0.5641,-0.0034,0.7594,negative,negative,True
+30-70,30-69,Right lingual gyrus,-0.0033,0.7689,-0.0071,0.5204,negative,negative,True
+30-70,30-69,Right middle occipital gyrus,0.0034,0.7604,-0.0018,0.8721,positive,negative,False
+30-70,30-69,Right occipital pole,-0.0113,0.3067,-0.0019,0.8663,negative,negative,True
+30-70,30-69,Right occipital fusiform gyrus,-0.0047,0.6684,-0.0005,0.9607,negative,negative,True
+30-70,30-69,Right superior occipital gyrus,0.0066,0.5498,0.0002,0.9824,positive,positive,False
+30-70,30-69,Left calcarine cortex,0.0021,0.8493,-0.0157,0.1569,positive,negative,False
+30-70,30-69,Left cuneus,0.0007,0.9468,0.0013,0.906,positive,positive,False
+30-70,30-69,Left inferior occipital gyrus,-0.0063,0.5677,-0.0101,0.3616,negative,negative,True
+30-70,30-69,Left lingual gyrus,0.001,0.926,-0.0071,0.5205,positive,negative,False
+30-70,30-69,Left middle occipital gyrus,-0.0156,0.1584,-0.016,0.1481,negative,negative,True
+30-70,30-69,Left occipital pole,-0.0262,0.018,-0.0127,0.2524,negative,negative,True
+30-70,30-69,Left occipital fusiform gyrus,-0.0116,0.2935,-0.0119,0.2811,negative,negative,True
+30-70,30-69,Left superior occipital gyrus,-0.0116,0.2938,-0.0175,0.1145,negative,negative,True
+30-70,30-69,Right anterior cingulate gyrus,0.0343,0.0019,0.0055,0.621,positive,positive,False
+30-70,30-69,Right middle cingulate gyrus,0.0418,0.0002,0.0111,0.3161,positive,positive,False
+30-70,30-69,Right posterior cingulate gyrus,0.023,0.0378,0.0065,0.5571,positive,positive,False
+30-70,30-69,Left anterior cingulate gyrus,0.0399,0.0003,0.011,0.3205,positive,positive,False
+30-70,30-69,Left middle cingulate gyrus,0.0464,0.0,0.0166,0.134,positive,positive,False
+30-70,30-69,Left posterior cingulate gyrus,0.0178,0.1071,0.0044,0.6943,positive,positive,False
+30-70,30-69,Right anterior insula,0.0135,0.2222,-0.0099,0.3697,positive,negative,False
+30-70,30-69,Right posterior insula,0.0195,0.0777,-0.0077,0.4881,positive,negative,False
+30-70,30-69,Left anterior insula,0.0179,0.1059,-0.0072,0.5146,positive,negative,False
+30-70,30-69,Left posterior insula,0.0276,0.0125,0.0034,0.7619,positive,positive,False

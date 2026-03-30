@@ -1,0 +1,18 @@
+Leave-One-Age-Group-Out Cross-Validation Summary
+==================================================
+
+Design: Train on 3 age groups, test on held-out 4th group.
+Purpose: Test whether brain-crash relationships generalise
+across age strata (cross-age-group transferability).
+
+Interpretation:
+- If LOAO performance is comparable to within-group,
+  the brain-crash signal is age-general.
+- If LOAO is substantially lower, the signal is
+  age-specific (supporting age-stratified models).
+
+Held-out Group     Training Groups  N_train  N_test  N_pos_test         ROC-AUC          PR-AUC              F1  N_boots
+         30-39 40-49, 50-59, 60-69     8415     576         115 0.515 +/- 0.018 0.211 +/- 0.010 0.151 +/- 0.038       20
+         40-49 30-39, 50-59, 60-69     6724    2267         264 0.537 +/- 0.012 0.130 +/- 0.005 0.196 +/- 0.016       20
+         50-59 30-39, 40-49, 60-69     5893    3098         309 0.513 +/- 0.008 0.102 +/- 0.003 0.109 +/- 0.021       20
+         60-69 30-39, 40-49, 50-59     6766    2225         164 0.486 +/- 0.015 0.073 +/- 0.004 0.002 +/- 0.005       20
